@@ -1,0 +1,33 @@
+
+[
+  {
+    "id": 1,
+    "nome": "Computer",
+    "categoria": "Elettronica",
+    "prezzo": 500
+  },
+  {
+    "id": 2,
+    "nome": "Cellulare",
+    "categoria": "Elettronica",
+    "prezzo": 150
+  },
+  {
+    "id": 3,
+    "nome": "Maglietta",
+    "categoria": "Abbigliamento",
+    "prezzo": 10
+  },
+  {
+    "id": 4,
+    "nome": "Collana",
+    "categoria": "Accessori",
+    "prezzo": 34
+  },
+  {
+    "id": 5,
+    "nome": "Cuffie",
+    "categoria": "Elettronica",
+    "prezzo": 56
+  }
+]

@@ -1,0 +1,44 @@
+<!--  Creare un file .json che rappresenti un array di prodotti. Ciascun prodotto dovrà avere un nome, una categoria ed un prezzo. Creare delle funzioni async-await che permettano di prendere i dati contenuti nel .json e mostrare delle card sulla landing page con tutti i dettagli del prodotto. Implementare le seguenti features:
+Utilizzare i moduli per le funzioni asincrone
+Aggiungere un loader che scompare dopo qualche secondo
+
+EXTRA:
+Fare in modo che le card dei prodotti appaiano solo dopo il click su un bottone.  -->
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Shop</h1>
+        <p>Scopri tutti i nostri prodotti!</p>
+    </header>
+
+    <main>
+
+        <button id="loadButton">
+            Mostra prodotti
+        </button>
+
+        <div id="loader" hidden>
+            Caricamento prodotti...
+        </div>
+
+        <section id="products"></section>
+
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+
+</html>
